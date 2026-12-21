@@ -7,10 +7,7 @@ Tenho interesse principalmente em back-end e full-stack, e busco uma oportunidad
 ## Tecnologias que estudo e uso em projetos
 
 - Java
-- Python
-- PHP e Laravel
 - SQL e bancos de dados relacionais
-- APIs REST
 - HTML, CSS e JavaScript
 - Git e GitHub
 
