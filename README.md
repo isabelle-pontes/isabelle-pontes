@@ -10,6 +10,7 @@ Tenho interesse principalmente em back-end e full-stack, e busco uma oportunidad
 - SQL com MySQL e PostgreSQL
 - HTML, CSS e JavaScript
 - Git e GitHub
+- React, Vite, Supabase e Vercel (em estudo em projeto pessoal)
 
 ## Projeto em destaque
 
