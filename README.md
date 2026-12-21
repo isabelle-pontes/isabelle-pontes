@@ -6,7 +6,7 @@ Tenho interesse principalmente em back-end e full-stack, e busco uma oportunidad
 
 ## Tecnologias que estudo e uso em projetos
 
-- Java
+- Java e Spring Boot
 - SQL e bancos de dados relacionais
 - HTML, CSS e JavaScript
 - Git e GitHub
