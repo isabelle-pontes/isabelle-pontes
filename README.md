@@ -1,16 +1,26 @@
-## Hi there 👋
+# Oi, eu sou a Isabelle Pontes 👋
 
-<!--
-**isabelle-pontes/isabelle-pontes** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Sou estudante de Análise e Desenvolvimento de Sistemas (5º semestre) e estou em transição de carreira do marketing para o desenvolvimento de software.
 
-Here are some ideas to get you started:
+Tenho interesse principalmente em back-end e full-stack, e busco uma oportunidade júnior 100% remota para trabalhar diretamente na minha área de estudo.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tecnologias que estudo e uso em projetos
+
+- Java
+- Python
+- PHP e Laravel
+- SQL e bancos de dados relacionais
+- APIs REST
+- HTML, CSS e JavaScript
+- Git e GitHub
+
+## Projeto em destaque
+
+### Sistema Web de Denúncias Anônimas
+Protótipo funcional com fluxo de denunciante e área administrativa, geração de protocolo, consulta de status e dashboard. Desenvolvido com HTML5, CSS3 e JavaScript.
+
+🔗 https://github.com/isabelle-pontes/sistema-denuncias
+
+## Sobre mim
+
+Trabalho durante o dia e estudo à noite. Minha experiência em marketing me deu uma base forte em comunicação, entendimento de negócio e trabalho com prazos — habilidades que levo comigo para a área de tecnologia.
